@@ -2,6 +2,7 @@
 layout: post
 title: "Boring by Design: A Home Lab Architecture I'd Comfortably Run in Production"
 tags: homelab selfhosting networking raspberry pi linux devops docker vpn
+mermaid: true
 ---
 
 <div style="text-align:center;">

@@ -20,7 +20,13 @@ My goal with this website is to share my experiences with life and some work I d
 
 Thank you for taking the time to learn more about me. I look forward to connecting with you!
 
-> _I have no special talent. I am only passionately curious. – Albert Einstein_
+<figure style="display:flex; align-items:center; gap:1.25rem; margin:2rem 0; padding:1rem 1.25rem; border-left:4px solid #2563eb; background:#f8fafc; border-radius:0 0.75rem 0.75rem 0;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Albert_Einstein_sticks_his_tongue.jpg/250px-Albert_Einstein_sticks_his_tongue.jpg" alt="Albert Einstein" loading="lazy" style="width:96px; height:96px; object-fit:cover; border-radius:50%; margin:0; flex:0 0 auto; box-shadow:0 3px 10px rgba(15, 23, 42, 0.18);" />
+  <figcaption style="margin:0; color:#334155; font-size:1.05rem; line-height:1.6;">
+    <span style="display:block; font-style:italic;">“I have no special talent. I am only passionately curious.”</span>
+    <cite style="display:block; margin-top:0.5rem; color:#64748b; font-size:0.9rem; font-style:normal; font-weight:600;">— Albert Einstein</cite>
+  </figcaption>
+</figure>
 
 <script>
   // Calculate years of experience (started November 2010)
