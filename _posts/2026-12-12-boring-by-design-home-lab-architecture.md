@@ -13,7 +13,7 @@ social_image: https://amey.jadiye.in/images/my_lab.jpg
 
 It began, as these things do, with a box of hardware I couldn't throw away.
 
-Two Raspberry Pi 5s, one of which I call **red boy** and the other **blackboy** — a naming convention I defend fiercely and would lose any argument about in a professional setting. A Raspberry Pi 1B from a much earlier chapter of my life. A Zero 2 W I bought for a project that never shipped. A Pentium 4 that has survived three jobs and two flat moves. Four routers, one of which is a TP-Link ER605 sitting under a desk doing nothing more dramatic than blinking. And a main PC that I use for work, from which I SSH into everything else, because that's where the comfort is.
+Two Raspberry Pi 5s, one of which I call **redboy** and the other **blackboy** — a naming convention I defend fiercely and would lose any argument about in a professional setting _(their names come from their casing color, btw)_. A Raspberry Pi 1B from a much earlier chapter of my life. A Zero 2 W I bought for a project that never shipped. A Pentium 4 that has survived three jobs and two flat moves. Four routers, one of which is a TP-Link ER605 sitting under a desk doing nothing more dramatic than blinking. And a main PC that I use for work, from which I SSH into everything else, because that's where the comfort is.
 
 Everything was connected. Nothing was *designed*. There's a difference, and it took me a embarrassingly long time to learn it.
 
