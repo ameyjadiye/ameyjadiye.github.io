@@ -90,14 +90,3 @@ title: Books
 | 46 | 1984 | George Orwell |
 | 47 | The Metamorphosis | Franz Kafka |
 
-## Reading Progress
-
-| Metric | Count |
-|---|---:|
-| Original books | 45 |
-| Suggested additions | 2 |
-| Total reading roadmap | 47 |
-| Completed | 0 |
-| Remaining | 47 |
-
-*The 7 Habits of Highly Effective People and Atomic Habits are additions, not part of the original collection. Human Brain and The Productivity Mindset need title/author verification.*
