@@ -2,6 +2,8 @@
   url: "/"
 - title: "About Me"
   url: "/about.html"
+- title: "Books"
+  url: "/books/"
 - title: "Archives"
   url: "/archives.html"
 - title: Subscribe
